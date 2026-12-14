@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/painting.dart';
 import 'package:act_thumbhash/act_thumbhash.dart';
 
 /// An [ImageProvider] that decodes a ThumbHash and provides proper caching.

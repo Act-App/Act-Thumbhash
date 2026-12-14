@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:act_thumbhash_flutter/act_thumbhash_flutter.dart';
 
 void main() => runApp(const MyApp());
